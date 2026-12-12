@@ -34,3 +34,4 @@ Portuguese (native) · English (basic, improving)
 ## Contact
 
 - GitHub: [Inoveiq](https://github.com/Inoveiq)
+- E-mail: Rafaelfreitas.code@gmail.com
